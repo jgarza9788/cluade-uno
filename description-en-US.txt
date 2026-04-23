@@ -1,0 +1,7 @@
+ClaudeUNO — Claude AI integration for LibreOffice.
+
+Ask Claude directly from Writer, Calc, Impress, Draw, Math, and Base.
+Select text, click ClaudeUNO > Ask Claude, enter your instruction, and
+Claude's response is inserted back into your document.
+
+Requires an Anthropic API key (https://console.anthropic.com).

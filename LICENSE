@@ -1,21 +1,86 @@
-MIT License
+Fair Source License, version 1.0
 
-Copyright (c) 2026 Justin Garza
+Copyright (C) 2026 Justin Garza
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Licensor: Justin Garza
+Software: ClaudeUNO
+Use Limitation: 5 users (named, concurrent, or as defined by Licensor)
+Change Date: 2029-01-01
+Change License: MIT
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+---
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. LICENSE GRANT
+
+Licensor grants each recipient of the Software ("you") a non-exclusive,
+non-transferable, royalty-free, fully paid-up license — under all of
+Licensor's copyright and patent rights — to use, copy, distribute, and
+prepare derivative works of the Software, subject to the Use Limitation
+and conditions below.
+
+2. USE LIMITATION
+
+Use is permitted for up to the number of users stated above. "Users"
+means distinct individuals who interact with the Software, whether
+directly or via an automated process. "You" includes all affiliates
+(entities controlling, controlled by, or under common control with you).
+
+If you exceed the Use Limitation, you must obtain a commercial license
+from Licensor before continuing use. Contact: [your email or URL]
+
+3. NETWORK USE
+
+Providing access to the Software over a network (e.g., as a hosted
+service or SaaS offering) counts as "use" for purposes of the Use
+Limitation. The number of end users with access determines compliance.
+
+4. CONDITIONS
+
+(a) Any redistribution, in source or binary form, must include a copy
+    of this license and retain all original copyright notices.
+
+(b) You may not sublicense, sell, or transfer rights beyond what this
+    license explicitly grants.
+
+(c) Derivative works must be clearly marked as modified from the
+    original Software.
+
+5. CHANGE DATE PROVISION
+
+On the Change Date above, the Software will be made available under
+the Change License (MIT). Until that date, this Fair Source License
+governs exclusively.
+
+6. TRADEMARKS
+
+This license does not grant any rights to use the Licensor's name,
+trademarks, service marks, or logos.
+
+7. PATENT RETALIATION
+
+If you initiate patent litigation against Licensor or any contributor
+alleging that the Software infringes a patent, your rights under this
+license terminate immediately and without notice.
+
+8. DISCLAIMER
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NON-INFRINGEMENT. LICENSOR DISCLAIMS ALL LIABILITY ARISING OUT OF
+OR IN CONNECTION WITH THE USE OF THE SOFTWARE, WHETHER IN CONTRACT,
+TORT, OR OTHERWISE.
+
+9. TERMINATION
+
+If you violate any term of this license, your rights terminate
+automatically. You have 30 days after becoming aware of a violation
+to cure it. If cured within that period, your rights are reinstated.
+Termination does not affect the rights of others who have received
+copies of the Software from you in compliance with this license.
+
+10. GOVERNING LAW
+
+This license is governed by the laws of the State of North Carolina,
+United States, without regard to conflict of law principles. Any
+disputes shall be resolved in the courts of Mecklenburg County, NC.
